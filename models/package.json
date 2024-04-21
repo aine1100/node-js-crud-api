@@ -5,7 +5,7 @@
   "main": "product.model.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start":"nodemon product.model.js"
+    "start": "node init && nodemon product.model.js"
   },
   "keywords": [],
   "author": "",
